@@ -1,0 +1,21 @@
+# Python junk
+__pycache__/
+*.py[cod]
+
+# Virtual Environment (Massive, never commit this)
+venv/
+env/
+
+# Data (We don't want to commit the actual data lake files)
+data/
+logs/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Security - Do NOT commit your actual API keys
+config/config.yaml
+
+# Files to store powershell commands
+commands.txt

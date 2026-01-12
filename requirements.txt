@@ -1,0 +1,14 @@
+# Kafka interaction
+kafka-python==2.0.2
+
+# API requests
+requests==2.31.0
+
+# Spark processing (Make sure you have Java 8/11 installed as per Spark requirements)
+pyspark==3.5.0
+
+# SQL Server connectivity
+pyodbc==5.0.1
+
+# Configuration management
+pyyaml==6.0.1

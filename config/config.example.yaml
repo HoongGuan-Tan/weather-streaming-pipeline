@@ -1,0 +1,8 @@
+api:
+  url: "https://api.openweathermap.org/data/2.5/weather"
+  key: "YOUR_API_KEY_HERE"
+  city: "Kuala Lumpur"
+
+kafka:
+  bootstrap_servers: "localhost:9092"
+  topic_name: "weather_raw"
