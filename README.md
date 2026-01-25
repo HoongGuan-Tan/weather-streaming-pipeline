@@ -1,6 +1,6 @@
 # Real-Time Weather Data Pipeline 🌦️
 
-A robust data engineering pipeline that ingests, processes, and stores real-time weather data using Apache Kafka, PySpark, and Parquet.
+A hands on project building a robust data engineering pipeline that ingests, processes, and stores real-time weather data using Apache Kafka, PySpark, and Parquet.
 
 ## 🏗️ Architecture
 1.  **Ingestion:** Python Producer fetches data from OpenWeatherMap API.
